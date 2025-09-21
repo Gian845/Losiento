@@ -1,0 +1,88 @@
+body {
+    background-image: url('hermosa-puesta-de-sol-sobre-el-lago-del-bosque.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+    margin: auto;
+    padding: auto;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    padding-top: 1%;
+    font-family: 'Great Vibes', cursive, 'Arial', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-size: 4em; 
+    letter-spacing: 8px;
+    animation: cambiarColor 3s infinite;
+}
+
+@keyframes cambiarColor {
+    0%   { color: purple; }
+    20%  { color: black; }
+    40%  { color: gold; }
+    60%  { color: white; }
+    80%  { color: red; }
+    100% { color: purple; }
+}
+
+.gif-caratula {
+    width: 420px;
+    height: 420px;
+    margin: 40px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 32px;
+    animation: caratulaColor 4s linear infinite;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.2);
+    padding: 32px;
+}
+
+@keyframes caratulaColor {
+    0%   { background: #e1bee7; }
+    25%  { background: #ffd700; }
+    50%  { background: #f06292; }
+    75%  { background: #b39ddb; }
+    100% { background: #e1bee7; }
+}
+
+.gif-caratula img {
+    width: 100%;
+    height: auto;
+    border-radius: 50px;
+    box-shadow: 0 2px 40px rgba(0,0,0,0.2);
+}
+
+h2 {
+    color: rgb(148, 73, 73);
+    text-align: center;
+    padding: 20px 10px;
+    font-family: 'Great Vibes', cursive, 'Arial', sans-serif;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    font-size: 5em; 
+    letter-spacing: 4px;
+    animation: cambiarColorH2 3s infinite;
+}
+
+@keyframes cambiarColorH2 {
+    0%   { color: purple; }
+    20%  { color: black; }
+    40%  { color: gold; }
+    60%  { color: white; }
+    80%  { color: red; }
+    100% { color: purple; }
+}
+
+iframe {
+    display: block;
+    margin: 40px auto 40px auto;
+    border-radius: 40px;
+    box-shadow: 50 40px 40px rgba(0,0,0,0.2);
+    width: 400px;
+    height: 400px;
+    max-width: 200vw;
+    max-height: 200vw;
+}
